@@ -60,14 +60,21 @@
     <apn
         mcc="242"
         mnc="02"
-        carrier="NetCom"
-        apn="netcom"
+        carrier="Telia"
+        apn="telia"
+        protocol="IPV4V6"
+        type="default,supl"
+    />
+    <apn
+        mcc="242"
+        mnc="02"
+        carrier="Telia MMS"
+        apn="mms"
         mmsc="http://mm/"
         mmsport="8080"
         mmsproxy="212.169.66.4"
-        port="8080"
-        proxy="10.254.254.10"
-        type="default,supl,mms"
+        protocol="IPV4V6"
+        type="mms"
     />
     <apn
         mcc="242"
@@ -114,6 +121,25 @@
     />
     <apn
         mcc="242"
+        mnc="06"
+        carrier="ICE"
+        apn="ice.net"
+        protocol="IP"
+        type="default,supl"
+    />
+    <apn
+        mcc="242"
+        mnc="06"
+        carrier="ICE MMS"
+        apn="mms.ice.net"
+        mmsc="http://mms"
+        mmsport="80"
+        mmsproxy="10.10.10.10"
+        protocol="IP"
+        type="mms"
+    />
+    <apn
+        mcc="242"
         mnc="08"
         carrier="TDC Internet"
         apn="internet"
@@ -136,5 +162,22 @@
         proxy=""
         type="mms"
         user=""
+    />
+    <apn
+        mcc="242"
+        mnc="15"
+        carrier="Telavox"
+        apn="internet"
+        protocol="IP"
+        type="default,supl"
+    />
+    <apn
+        mcc="242"
+        mnc="15"
+        carrier="Telavox MMS"
+        apn="mms"
+        mmsc="http://mms.media"
+        protocol="IP"
+        type="mms"
     />
 </apns>
