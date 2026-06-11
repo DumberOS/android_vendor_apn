@@ -7,57 +7,6 @@
 <apns version="8">
     <apn
         mcc="302"
-        mnc="130"
-        carrier="Xplore IMS"
-        apn="ims"
-        carrier_id="2435"
-        mtu="1430"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="ims"
-        user_editable="0"
-    />
-    <apn
-        mcc="302"
-        mnc="130"
-        carrier="Xplore Mobility"
-        apn="internet.xploremobile.com"
-        carrier_id="2435"
-        mmsc="http://mmsc.xploremobile.com"
-        mmsport="80"
-        mtu="1430"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="default,mms,dun"
-        user_editable="0"
-    />
-    <apn
-        mcc="302"
-        mnc="130"
-        carrier="Xplore SOS"
-        apn="sos"
-        carrier_id="2435"
-        mtu="1430"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="emergency"
-        user_editable="0"
-        user_visible="0"
-    />
-    <apn
-        mcc="302"
-        mnc="130"
-        carrier="Xplore XCAP"
-        apn="xcap.xploremobile.com"
-        carrier_id="2435"
-        mtu="1430"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="xcap"
-        user_editable="0"
-    />
-    <apn
-        mcc="302"
         mnc="150"
         carrier="Cogeco"
         apn="data.cogeco"
@@ -70,6 +19,7 @@
         mnc="150"
         carrier="Cogeco IMS"
         apn="ims"
+        bearer_bitmask="14|20"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
         type="ims"
@@ -85,54 +35,6 @@
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
         type="mms"
-    />
-    <apn
-        mcc="302"
-        mnc="150"
-        carrier="Cogeco SOS"
-        apn="sos"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="emergency"
-    />
-    <apn
-        mcc="302"
-        mnc="151"
-        carrier="Cogeco"
-        apn="data.cogeco"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="default"
-    />
-    <apn
-        mcc="302"
-        mnc="151"
-        carrier="Cogeco IMS"
-        apn="ims"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="ims"
-    />
-    <apn
-        mcc="302"
-        mnc="151"
-        carrier="Cogeco MMS"
-        apn="mms.cogeco"
-        mmsc="http://mms.cogeco.ca/"
-        mmsport="8080"
-        mmsproxy="10.232.12.49"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="mms"
-    />
-    <apn
-        mcc="302"
-        mnc="151"
-        carrier="Cogeco SOS"
-        apn="sos"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="emergency"
     />
     <apn
         mcc="302"
@@ -147,8 +49,7 @@
         mvno_match_data="4B4F"
         mvno_type="gid"
         protocol="IPV4V6"
-        roaming_protocol="IP"
-        type="default,mms,supl,ia"
+        type="default,dun,ia,mms"
         user_editable="false"
     />
     <apn
@@ -325,6 +226,32 @@
     <apn
         mcc="302"
         mnc="220"
+        carrier="TELUS CCP"
+        apn="pp.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,supl,hipri,ia"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="220"
+        carrier="TELUS CCP XCAP"
+        apn="ccp-services.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
+        type="xcap"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="220"
         carrier="TELUS IMS"
         apn="ims"
         bearer_bitmask="3|9|10|11|14|15|18|20"
@@ -339,6 +266,35 @@
     <apn
         mcc="302"
         mnc="220"
+        carrier="TELUS IMS"
+        apn="ims"
+        bearer_bitmask="3|9|10|11|14|15|18|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
+        type="ims"
+        user_visible="false"
+    />
+    <apn
+        mcc="302"
+        mnc="220"
+        carrier="TELUS MMS"
+        apn="sp.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|18|20"
+        mmsc="http://aliasredirect.net/proxy/mmsc"
+        mmsport="8799"
+        mmsproxy="mmscproxy.mobility.ca"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="mms"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="220"
         carrier="TELUS SOS"
         apn="sos"
         carrier_id="1404"
@@ -346,6 +302,18 @@
         mvno_type="gid"
         protocol="IPV6"
         roaming_protocol="IPV4V6"
+        type="emergency"
+        user_visible="false"
+    />
+    <apn
+        mcc="302"
+        mnc="220"
+        carrier="TELUS SOS"
+        apn="sos"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
         type="emergency"
         user_visible="false"
     />
@@ -395,6 +363,18 @@
     />
     <apn
         mcc="302"
+        mnc="220"
+        carrier="Telus Tethered"
+        apn="isp.telus.com"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="dun"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
         mnc="221"
         carrier="Koodo"
         apn="sp.koodo.com"
@@ -406,8 +386,7 @@
         mvno_match_data="4B4F"
         mvno_type="gid"
         protocol="IPV4V6"
-        roaming_protocol="IP"
-        type="default,mms,supl,ia"
+        type="default,dun,ia,mms"
         user_editable="false"
     />
     <apn
@@ -584,6 +563,45 @@
     <apn
         mcc="302"
         mnc="221"
+        carrier="TELUS CCP"
+        apn="pp.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,supl,hipri,ia"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
+        carrier="TELUS CCP XCAP"
+        apn="ccp-services.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
+        type="xcap"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
+        carrier="TELUS IMS"
+        apn="ims"
+        bearer_bitmask="3|9|10|11|14|15|18|20"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
+        type="ims"
+        user_visible="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
         carrier="TELUS IMS"
         apn="ims"
         bearer_bitmask="3|9|10|11|14|15|18|20"
@@ -593,6 +611,34 @@
         protocol="IPV6"
         roaming_protocol="IPV6"
         type="ims"
+        user_visible="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
+        carrier="TELUS MMS"
+        apn="sp.telus.com"
+        bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|18|20"
+        mmsc="http://aliasredirect.net/proxy/mmsc"
+        mmsport="8799"
+        mmsproxy="mmscproxy.mobility.ca"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="mms"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
+        carrier="TELUS SOS"
+        apn="sos"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV6"
+        roaming_protocol="IPV6"
+        type="emergency"
         user_visible="false"
     />
     <apn
@@ -649,6 +695,18 @@
         mvno_type="gid"
         protocol="IP"
         roaming_protocol="IP"
+        type="dun"
+        user_editable="false"
+    />
+    <apn
+        mcc="302"
+        mnc="221"
+        carrier="Telus Tethered"
+        apn="isp.telus.com"
+        mvno_match_data="4C4F"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
         type="dun"
         user_editable="false"
     />
@@ -979,6 +1037,20 @@
     <apn
         mcc="302"
         mnc="480"
+        carrier="Eeyou"
+        apn="apn.em.com"
+        mmsc="http://mms.eeyoumobility.com"
+        mmsport="80"
+        mmsproxy="mms.eeyoumobility.com"
+        mvno_match_data="02"
+        mvno_type="gid"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,mms"
+    />
+    <apn
+        mcc="302"
+        mnc="480"
         carrier="SSI"
         apn="ssi992.ssimicro.com"
         mmsc="http://mms.ssimicro.com"
@@ -986,6 +1058,20 @@
         mmsproxy="mms.ssimicro.com"
         mvno_match_data="302480017"
         mvno_type="imsi"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,mms"
+    />
+    <apn
+        mcc="302"
+        mnc="480"
+        carrier="SSI"
+        apn="ssi992.ssimicro.com"
+        mmsc="http://mms.ssimicro.com"
+        mmsport="80"
+        mmsproxy="mms.ssimicro.com"
+        mvno_match_data="01"
+        mvno_type="gid"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
         type="default,mms"
@@ -1024,17 +1110,6 @@
         mmsproxy="74.115.197.70"
         type="mms"
         user_editable="false"
-    />
-    <apn
-        mcc="302"
-        mnc="490"
-        carrier="Freedom Mobile SOS"
-        apn="e911.mobilefrdm.ca"
-        carrier_id="1895"
-        protocol="IPV4V6"
-        roaming_protocol="IPV4V6"
-        type="emergency"
-        user_visible="false"
     />
     <apn
         mcc="302"
